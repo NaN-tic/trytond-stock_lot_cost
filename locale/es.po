@@ -113,3 +113,15 @@ msgstr "Categoría coste de lote"
 msgctxt "view:stock.lot.cost_line:"
 msgid "Stock Lot Cost Line"
 msgstr "Línea coste de lote"
+
+msgctxt "field:stock.lot,total_cost:"
+msgid "Total Cost"
+msgstr "Coste total"
+
+msgctxt "model:ir.message,text:msg_category_name_unique"
+msgid "The Name of the Lot Cost Category must be unique."
+msgstr "El nombre de la categoría de coste del lote debe ser único."
+
+msgctxt "model:stock.lot.cost_category,string:"
+msgid "Stock Lot Cost Category"
+msgstr "Categoría de coste del lote"
