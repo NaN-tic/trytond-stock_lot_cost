@@ -4,7 +4,7 @@ msgstr "Content-Type: text/plain; charset=utf-8\n"
 
 msgctxt "field:stock.lot,cost_lines:"
 msgid "Cost Lines"
-msgstr "Linies de cost"
+msgstr "Línies de cost"
 
 msgctxt "field:stock.lot,cost_price:"
 msgid "Cost Price"
@@ -84,7 +84,7 @@ msgstr "Categoria cost del lot"
 
 msgctxt "model:ir.action,name:act_stock_lot_cost_line"
 msgid "Stock Lot Cost Line"
-msgstr "Linia cost del lot"
+msgstr "Línia de cost del lot"
 
 msgctxt "model:ir.ui.menu,name:menu_stock_lot_cost_category"
 msgid "Lot Cost Category"
@@ -104,7 +104,7 @@ msgstr "Preu estàndar"
 
 msgctxt "model:stock.lot.cost_line,name:"
 msgid "Stock Lot Cost Line"
-msgstr "Linia cost del lot"
+msgstr "Línia de cost del lot"
 
 msgctxt "view:stock.lot.cost_category:"
 msgid "Stock Lot Cost Category"
@@ -112,4 +112,16 @@ msgstr "Categoria cost del lot"
 
 msgctxt "view:stock.lot.cost_line:"
 msgid "Stock Lot Cost Line"
-msgstr "Linia cost del lot"
+msgstr "Línia de cost del lot"
+
+msgctxt "field:stock.lot,total_cost:"
+msgid "Total Cost"
+msgstr "Cost total"
+
+msgctxt "model:ir.message,text:msg_category_name_unique"
+msgid "The Name of the Lot Cost Category must be unique."
+msgstr "El nom de la categoria de cost del lot ha de ser únic."
+
+msgctxt "model:stock.lot.cost_category,string:"
+msgid "Stock Lot Cost Category"
+msgstr "Categoria de cost del lot"
